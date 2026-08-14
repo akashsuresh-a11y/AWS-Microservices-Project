@@ -1,0 +1,36 @@
+# Maven
+target/
+*.class
+
+# Java
+*.log
+
+# Spring
+application-local.properties
+application-secret.properties
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+application-local.properties
+application-secret.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# AWS
+.aws/
+
+# Logs
+*.log
